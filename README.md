@@ -819,3 +819,4 @@
 * [Problem 818](https://projecteuler.net/problem=818) | [Solution](src/problem_818.py)
 * [Problem 819](https://projecteuler.net/problem=819) | [Solution](src/problem_819.py)
 * [Problem 820](https://projecteuler.net/problem=820) | [Solution](src/problem_820.py)
+* [Problem 821](https://projecteuler.net/problem=821) | [Solution](src/problem_821.py)
