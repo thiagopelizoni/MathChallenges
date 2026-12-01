@@ -826,3 +826,4 @@
 * [Problem 825](https://projecteuler.net/problem=825) | [Solution](src/problem_825.py)
 * [Problem 826](https://projecteuler.net/problem=826) | [Solution](src/problem_826.py)
 * [Problem 827](https://projecteuler.net/problem=827) | [Solution](src/problem_827.py)
+* [Problem 828](https://projecteuler.net/problem=828) | [Solution](src/problem_828.py)
