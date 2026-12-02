@@ -828,3 +828,4 @@
 * [Problem 827](https://projecteuler.net/problem=827) | [Solution](src/problem_827.py)
 * [Problem 828](https://projecteuler.net/problem=828) | [Solution](src/problem_828.py)
 * [Problem 829](https://projecteuler.net/problem=829) | [Solution](src/problem_829.py)
+* [Problem 830](https://projecteuler.net/problem=830) | [Solution](src/problem_830.py)
