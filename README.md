@@ -833,3 +833,4 @@
 * [Problem 832](https://projecteuler.net/problem=832) | [Solution](src/problem_832.py)
 * [Problem 833](https://projecteuler.net/problem=833) | [Solution](src/problem_833.py)
 * [Problem 834](https://projecteuler.net/problem=834) | [Solution](src/problem_834.py)
+* [Problem 835](https://projecteuler.net/problem=835) | [Solution](src/problem_835.py)
