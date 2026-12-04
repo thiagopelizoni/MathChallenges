@@ -838,3 +838,4 @@
 * [Problem 837](https://projecteuler.net/problem=837) | [Solution](src/problem_837.py)
 * [Problem 838](https://projecteuler.net/problem=838) | [Solution](src/problem_838.py)
 * [Problem 839](https://projecteuler.net/problem=839) | [Solution](src/problem_839.py)
+* [Problem 840](https://projecteuler.net/problem=840) | [Solution](src/problem_840.py)
