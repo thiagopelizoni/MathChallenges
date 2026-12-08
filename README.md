@@ -858,3 +858,4 @@
 * [Problem 857](https://projecteuler.net/problem=857) | [Solution](src/problem_857.py)
 * [Problem 858](https://projecteuler.net/problem=858) | [Solution](src/problem_858.py)
 * [Problem 859](https://projecteuler.net/problem=859) | [Solution](src/problem_859.py)
+* [Problem 860](https://projecteuler.net/problem=860) | [Solution](src/problem_860.py)
