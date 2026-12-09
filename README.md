@@ -861,3 +861,4 @@
 * [Problem 860](https://projecteuler.net/problem=860) | [Solution](src/problem_860.py)
 * [Problem 861](https://projecteuler.net/problem=861) | [Solution](src/problem_861.py)
 * [Problem 862](https://projecteuler.net/problem=862) | [Solution](src/problem_862.py)
+* [Problem 863](https://projecteuler.net/problem=863) | [Solution](src/problem_863.py)
