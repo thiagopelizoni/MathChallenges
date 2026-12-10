@@ -866,3 +866,4 @@
 * [Problem 865](https://projecteuler.net/problem=865) | [Solution](src/problem_865.py)
 * [Problem 866](https://projecteuler.net/problem=866) | [Solution](src/problem_866.py)
 * [Problem 867](https://projecteuler.net/problem=867) | [Solution](src/problem_867.py)
+* [Problem 868](https://projecteuler.net/problem=868) | [Solution](src/problem_868.py)
