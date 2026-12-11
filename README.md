@@ -874,3 +874,4 @@
 * [Problem 873](https://projecteuler.net/problem=873) | [Solution](src/problem_873.py)
 * [Problem 874](https://projecteuler.net/problem=874) | [Solution](src/problem_874.py)
 * [Problem 875](https://projecteuler.net/problem=875) | [Solution](src/problem_875.py)
+* [Problem 876](https://projecteuler.net/problem=876) | [Solution](src/problem_876.py)
