@@ -888,3 +888,4 @@
 * [Problem 887](https://projecteuler.net/problem=887) | [Solution](src/problem_887.py)
 * [Problem 888](https://projecteuler.net/problem=888) | [Solution](src/problem_888.py)
 * [Problem 889](https://projecteuler.net/problem=889) | [Solution](src/problem_889.py)
+* [Problem 890](https://projecteuler.net/problem=890) | [Solution](src/problem_890.py)
