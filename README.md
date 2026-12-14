@@ -884,3 +884,4 @@
 * [Problem 883](https://projecteuler.net/problem=883) | [Solution](src/problem_883.py)
 * [Problem 884](https://projecteuler.net/problem=884) | [Solution](src/problem_884.py)
 * [Problem 885](https://projecteuler.net/problem=885) | [Solution](src/problem_885.py)
+* [Problem 886](https://projecteuler.net/problem=886) | [Solution](src/problem_886.py)
