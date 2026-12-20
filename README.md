@@ -922,3 +922,4 @@
 * [Problem 921](https://projecteuler.net/problem=921) | [Solution](src/problem_921.py)
 * [Problem 922](https://projecteuler.net/problem=922) | [Solution](src/problem_922.py)
 * [Problem 923](https://projecteuler.net/problem=923) | [Solution](src/problem_923.py)
+* [Problem 924](https://projecteuler.net/problem=924) | [Solution](src/problem_924.py)
