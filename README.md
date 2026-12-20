@@ -919,3 +919,4 @@
 * [Problem 918](https://projecteuler.net/problem=918) | [Solution](src/problem_918.py)
 * [Problem 919](https://projecteuler.net/problem=919) | [Solution](src/problem_919.py)
 * [Problem 920](https://projecteuler.net/problem=920) | [Solution](src/problem_920.py)
+* [Problem 921](https://projecteuler.net/problem=921) | [Solution](src/problem_921.py)
