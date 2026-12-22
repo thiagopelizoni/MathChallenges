@@ -934,3 +934,4 @@
 * [Problem 933](https://projecteuler.net/problem=933) | [Solution](src/problem_933.py)
 * [Problem 934](https://projecteuler.net/problem=934) | [Solution](src/problem_934.py)
 * [Problem 935](https://projecteuler.net/problem=935) | [Solution](src/problem_935.py)
+* [Problem 936](https://projecteuler.net/problem=936) | [Solution](src/problem_936.py)
