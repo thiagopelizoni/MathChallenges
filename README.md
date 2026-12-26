@@ -951,3 +951,4 @@
 * [Problem 950](https://projecteuler.net/problem=950) | [Solution](src/problem_950.py)
 * [Problem 951](https://projecteuler.net/problem=951) | [Solution](src/problem_951.py)
 * [Problem 952](https://projecteuler.net/problem=952) | [Solution](src/problem_952.py)
+* [Problem 953](https://projecteuler.net/problem=953) | [Solution](src/problem_953.py)
