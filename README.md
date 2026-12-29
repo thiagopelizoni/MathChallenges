@@ -967,3 +967,4 @@
 * [Problem 966](https://projecteuler.net/problem=966) | [Solution](src/problem_966.py)
 * [Problem 967](https://projecteuler.net/problem=967) | [Solution](src/problem_967.py)
 * [Problem 968](https://projecteuler.net/problem=968) | [Solution](src/problem_968.py)
+* [Problem 969](https://projecteuler.net/problem=969) | [Solution](src/problem_969.py)
