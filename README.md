@@ -981,3 +981,4 @@
 * [Problem 980](https://projecteuler.net/problem=980) | [Solution](src/problem_980.py)
 * [Problem 981](https://projecteuler.net/problem=981) | [Solution](src/problem_981.py)
 * [Problem 982](https://projecteuler.net/problem=982) | [Solution](src/problem_982.py)
+* [Problem 983](https://projecteuler.net/problem=983) | [Solution](src/problem_983.py)
